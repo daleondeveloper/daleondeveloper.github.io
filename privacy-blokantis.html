@@ -60,7 +60,8 @@
     <li>Gameplay analytics events (session length, level progression, in-game actions);</li>
     <li>Purchase events (which item was bought, its price, whether the purchase
         succeeded) — never your payment details;</li>
-    <li>Technical data such as errors and performance of the ad components.</li>
+    <li>Crash reports and other technical data: errors in the Game, the state of the device and
+        where in the Game it happened, and performance of the ad components.</li>
   </ul>
 
   <h2>2. Game progress, iCloud and Game Center</h2>
@@ -107,7 +108,7 @@
   </ul>
   <p><strong>Other services</strong></p>
   <ul>
-    <li><strong>Google Firebase Analytics</strong> (gameplay analytics) —
+    <li><strong>Google Firebase Analytics and Crashlytics</strong> (gameplay analytics, crash reports) —
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a></li>
     <li><strong>AppsFlyer</strong> (install attribution and ad measurement) —
         <a href="https://www.appsflyer.com/legal/services-privacy-policy/" target="_blank" rel="noopener">privacy policy</a></li>
@@ -125,8 +126,9 @@
   <p><strong>Earlier versions.</strong> Version 1.1.1 and earlier show ads through
   <strong>Unity LevelPlay (ironSource)</strong> and <strong>Unity Ads</strong>
   (<a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">privacy policy</a>)
-  instead of the advertising services listed above. In-app purchases, iCloud saving and some
-  in-game settings described in this policy are available only in newer versions.</p>
+  instead of the advertising services listed above. In-app purchases, iCloud saving, some
+  in-game settings and the EEA, UK and Switzerland ad rule in section 6 are available only in
+  newer versions.</p>
   <p class="muted">Ad networks can be added only with an app update; if we add one, this
   policy will be updated before that update is released.</p>
 
@@ -135,11 +137,13 @@
     <li>To display ads: optional rewarded ads, which play only when you tap to watch one,
         and occasional ads after a lost level. Blokantis Pass removes the ads between
         levels;</li>
-    <li>To show personalized ads — only if you allow tracking in the iOS prompt;
-        otherwise ads are contextual (non-personalized);</li>
+    <li>To show personalized ads — only if you allow tracking in the iOS prompt and your
+        device is not set to the EEA, the UK or Switzerland; otherwise ads are contextual
+        (non-personalized);</li>
     <li>To measure ad performance and attribute app installs to ad campaigns;</li>
     <li>To deliver and restore your purchases;</li>
     <li>To understand aggregate gameplay behaviour and improve game balance;</li>
+    <li>To find and fix crashes and errors;</li>
     <li>To deliver push notifications you have agreed to receive.</li>
   </ul>
 
@@ -150,9 +154,13 @@
         not used, no consent for personalized advertising is passed to our ad partners, and
         ads remain non-personalized. You can change this at any time in
         <em>Settings → Privacy &amp; Security → Tracking</em>.</li>
+    <li><strong>EEA, UK and Switzerland.</strong> If the region or time zone of your device
+        is in one of these countries, the Game asks our ad partners for non-personalized
+        ads only, whatever you answer in the iOS prompt. This check runs on
+        your device.</li>
     <li><strong>Statistics.</strong> In the Game, open
-        <em>Settings → Privacy Choices → Game &amp; Ad Stats</em> to turn off analytics (Firebase Analytics and
-        AppsFlyer).</li>
+        <em>Settings → Privacy Choices → Game &amp; Ad Stats</em> to turn off analytics and crash reports (Firebase Analytics,
+        Firebase Crashlytics and AppsFlyer).</li>
     <li><strong>Notifications.</strong> They are optional. Turn them off in
         <em>Settings → Privacy Choices</em> in the Game or in
         <em>Settings → Notifications</em> on your device. Reminders created by the Game
